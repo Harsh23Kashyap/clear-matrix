@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "cases": 1168,
+  "strong_reference_equal": 1168,
+  "original_assignments_checked": 24320,
+  "full_small_extended_assignments_checked": 130560,
+  "factorized_extension_witnesses_checked": 10044,
+  "mutations": 148,
+  "accepted_mutations": [
+    {
+      "id": "authored-n8-m4-s1-mix0-zero_original_column",
+      "changed": false
+    }
+  ],
+  "first_outcomes_sha256": "36dea24070f863f60d1467f980d8345c4e812b9a8415dc657e4ea77440ab8306"
+}
