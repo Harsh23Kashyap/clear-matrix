@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "sat_outsourcing": {
+    "file": "sources/sat-outsourcing.txt",
+    "lines_read": [
+      1,
+      645
+    ],
+    "pages": 9,
+    "visual_math_pages": [
+      4,
+      5
+    ],
+    "figures": "No figures found; tables not digitized",
+    "source": "https://arxiv.org/abs/2505.16137v1"
+  },
+  "firewall_regulatory": {
+    "file": "sources/firewall-regulatory.txt",
+    "lines_read": [
+      1,
+      389
+    ],
+    "visual_math_review": "not performed; contextual reading only",
+    "publication_metadata_warning": "PDF has2019 template/placeholder DOI; arXiv deposit2025 is not a verified conference publication"
+  },
+  "implementation_status": "no source implementation located; own SectionIII-B reconstruction planned",
+  "role": "Official INI page and author homepage disagree in title. Retain author current S3D/CyLab wording without asserting current INI appointment.",
+  "hashes": {
+    "sat-outsourcing.txt": "f2155c1c27f55d0c453a408820e26fd96d4438c764d70931fcefdd8499e6c6cc",
+    "current-personal.html": "7d8ddb942b60649de70b5c717e4fc5080ce823d83c18aefd9b44ebea4ccff50e",
+    "acquisition.json": "d402520814c6d9c96f18b1e0b4682b3ac77542271588cb923a414f986535820b",
+    "sat-page5.png": "132d472ceca9da778306eef68b92030e2383acaa97927d0edae97e7b34c26f6d",
+    "sat-page4.png": "9c28eac35a18a1581782bdd609ed491cab0d0d1601c67dda736d303097678a7f",
+    "sat-outsourcing.pdf": "986af0d5433d10ba7fd2b944b072a885dc77b56343155b8c440335b77ba91ff4",
+    "current-personal.txt": "b4452b527a1323dcbdf9be87881edb2e1e12cdb2a466dc48eb29a573d7e0790e",
+    "firewall-regulatory.pdf": "e6217e238e538aa7a3315a8dcff8967ea25763ab9cbfdc36e1c3eb9431f2a5ba",
+    "ini-role.html": "82122c18d0c79ec4be9505b5bb31a1618e6a5ca12ed0bbcc0b9b01302b6a80af",
+    "paper-acquisition.json": "c55e6a896a493323658188bba870533ef612453cea06debef9d56dbc9e82011b",
+    "publications.html": "207849066e5bd7d0ada330e1e90f5fb0e352fa6243487864d2265a8260c0f0d0",
+    "firewall-regulatory.txt": "f9ae5165199547b132e8650c5cc50d61cb3c1f86b2d46a1ac0ccc7401218fd73"
+  }
+}

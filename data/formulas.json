@@ -1,0 +1,8619 @@
+{
+  "row_mix_replicates": 4,
+  "formulas": [
+    {
+      "id": "paper-worked",
+      "kind": "paper_worked_example",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-001",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-002",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-003",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-004",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-005",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-006",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-007",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-008",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-009",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-010",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-011",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-012",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-013",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-014",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-015",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-016",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-017",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-018",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-019",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-020",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-021",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-022",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-023",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-024",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-025",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-026",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-027",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-028",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-029",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-030",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-031",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-032",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-033",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-034",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-035",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-036",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-037",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-038",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-039",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-040",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-041",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-042",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-043",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-044",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-045",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-046",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-047",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-048",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-049",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-050",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-051",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-052",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-053",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-054",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-055",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-056",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-057",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-058",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-059",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-060",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-061",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-062",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-063",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-064",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-065",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-066",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-067",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-068",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-069",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-070",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-071",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-072",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-073",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-074",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-075",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-076",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-077",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-078",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-079",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-080",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-081",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-082",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-083",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-084",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-085",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-086",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-087",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-088",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-089",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-090",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-091",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-092",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-093",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-094",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-095",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-096",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-097",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-098",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-099",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-100",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-101",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-102",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-103",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-104",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-105",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-106",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-107",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-108",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-109",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-110",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-111",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-112",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-113",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-114",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-115",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-116",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-117",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-118",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-119",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-120",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-121",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-122",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-123",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-124",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-125",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-126",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-127",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "census-128",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-129",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-130",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-131",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-132",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-133",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-134",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-135",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-136",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-137",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-138",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-139",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-140",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-141",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-142",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-143",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-144",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-145",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-146",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-147",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-148",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-149",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-150",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-151",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-152",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-153",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-154",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-155",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-156",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-157",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-158",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-159",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-160",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-161",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-162",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-163",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-164",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-165",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-166",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-167",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-168",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-169",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-170",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-171",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-172",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-173",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-174",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-175",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-176",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-177",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-178",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-179",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-180",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-181",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-182",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-183",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-184",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-185",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-186",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-187",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-188",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-189",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-190",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-191",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-192",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-193",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-194",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-195",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-196",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-197",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-198",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-199",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-200",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-201",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-202",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-203",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-204",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-205",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-206",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-207",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-208",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-209",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-210",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-211",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-212",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-213",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-214",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-215",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-216",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-217",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-218",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-219",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-220",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-221",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-222",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-223",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-224",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-225",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-226",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-227",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-228",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-229",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-230",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-231",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-232",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-233",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-234",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-235",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-236",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-237",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-238",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-239",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-240",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-241",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-242",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-243",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-244",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-245",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-246",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-247",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-248",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-249",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-250",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-251",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-252",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-253",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-254",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "census-255",
+      "kind": "complete_three_variable_family",
+      "n": 3,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m4-s0",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -3,
+          -4
+        ],
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          -1,
+          3,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m4-s1",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -1,
+          -3,
+          -4
+        ],
+        [
+          2,
+          3,
+          -4
+        ],
+        [
+          -1,
+          3,
+          4
+        ],
+        [
+          -2,
+          -3,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m4-s2",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          1,
+          -3,
+          4
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          -3,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m4-s3",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -2,
+          -3,
+          -4
+        ],
+        [
+          -1,
+          -2,
+          -4
+        ],
+        [
+          -1,
+          -3,
+          4
+        ],
+        [
+          1,
+          3,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m8-s0",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          2,
+          3,
+          -4
+        ],
+        [
+          -1,
+          -2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -4
+        ],
+        [
+          1,
+          3,
+          -4
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -2,
+          3,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m8-s1",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -2,
+          -3,
+          -4
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          2,
+          -3,
+          -4
+        ],
+        [
+          -1,
+          3,
+          -4
+        ],
+        [
+          2,
+          3,
+          -4
+        ],
+        [
+          1,
+          -2,
+          -4
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m8-s2",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          1,
+          -3,
+          -4
+        ],
+        [
+          -2,
+          3,
+          -4
+        ],
+        [
+          1,
+          3,
+          -4
+        ],
+        [
+          -2,
+          3,
+          -4
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          -2,
+          3,
+          -4
+        ],
+        [
+          -1,
+          -2,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m8-s3",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          -1,
+          2,
+          -4
+        ],
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          2,
+          -3,
+          4
+        ],
+        [
+          -2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m12-s0",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          1,
+          3,
+          -4
+        ],
+        [
+          -2,
+          3,
+          4
+        ],
+        [
+          -2,
+          3,
+          4
+        ],
+        [
+          2,
+          -3,
+          4
+        ],
+        [
+          -2,
+          -3,
+          -4
+        ],
+        [
+          1,
+          -3,
+          4
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          2,
+          -3,
+          4
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m12-s1",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          -1,
+          3,
+          -4
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          -1,
+          3,
+          -4
+        ],
+        [
+          2,
+          -3,
+          4
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          1,
+          2,
+          -4
+        ],
+        [
+          1,
+          2,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m12-s2",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          -1,
+          -2,
+          4
+        ],
+        [
+          1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          3,
+          -4
+        ],
+        [
+          -1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          -4
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          -2,
+          -3,
+          -4
+        ],
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          -2,
+          3,
+          -4
+        ],
+        [
+          1,
+          -2,
+          -4
+        ],
+        [
+          -2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n4-m12-s3",
+      "kind": "authored_scale_check",
+      "n": 4,
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          -2,
+          3,
+          -4
+        ],
+        [
+          2,
+          -3,
+          -4
+        ],
+        [
+          1,
+          -2,
+          -4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          1,
+          -2,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m4-s0",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -1,
+          -4,
+          6
+        ],
+        [
+          1,
+          2,
+          -6
+        ],
+        [
+          1,
+          3,
+          -6
+        ],
+        [
+          1,
+          3,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m4-s1",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          1,
+          5,
+          -6
+        ],
+        [
+          1,
+          -3,
+          6
+        ],
+        [
+          -2,
+          3,
+          6
+        ],
+        [
+          -3,
+          -4,
+          -5
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m4-s2",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -2,
+          -5,
+          6
+        ],
+        [
+          1,
+          -4,
+          -5
+        ],
+        [
+          1,
+          -4,
+          5
+        ],
+        [
+          -2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m4-s3",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -1,
+          -3,
+          -4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          -1,
+          -5,
+          6
+        ],
+        [
+          1,
+          -4,
+          -5
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m8-s0",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          -1,
+          2,
+          5
+        ],
+        [
+          1,
+          -2,
+          -6
+        ],
+        [
+          2,
+          -3,
+          4
+        ],
+        [
+          -3,
+          -4,
+          5
+        ],
+        [
+          1,
+          -4,
+          -5
+        ],
+        [
+          -1,
+          5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          -6
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m8-s1",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -2,
+          -5,
+          -6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          -5
+        ],
+        [
+          3,
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -2,
+          -4
+        ],
+        [
+          -1,
+          3,
+          -6
+        ],
+        [
+          -1,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -4,
+          -5
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m8-s2",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          -2,
+          -3,
+          -4
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          -4,
+          6
+        ],
+        [
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m8-s3",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          2,
+          -3,
+          5
+        ],
+        [
+          2,
+          -3,
+          -5
+        ],
+        [
+          -1,
+          -5,
+          -6
+        ],
+        [
+          -2,
+          3,
+          -5
+        ],
+        [
+          -1,
+          3,
+          -4
+        ],
+        [
+          3,
+          4,
+          -5
+        ],
+        [
+          -2,
+          -4,
+          5
+        ],
+        [
+          1,
+          -5,
+          -6
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m12-s0",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -2,
+          -5,
+          6
+        ],
+        [
+          3,
+          -5,
+          6
+        ],
+        [
+          -3,
+          5,
+          -6
+        ],
+        [
+          -3,
+          -4,
+          -5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          1,
+          -5,
+          6
+        ],
+        [
+          2,
+          -4,
+          5
+        ],
+        [
+          -2,
+          -5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          -1,
+          4,
+          6
+        ],
+        [
+          4,
+          -5,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m12-s1",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -2,
+          -3,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          6
+        ],
+        [
+          -2,
+          -3,
+          6
+        ],
+        [
+          -3,
+          5,
+          -6
+        ],
+        [
+          1,
+          2,
+          -6
+        ],
+        [
+          -1,
+          3,
+          6
+        ],
+        [
+          2,
+          3,
+          -6
+        ],
+        [
+          -1,
+          3,
+          -6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          -3,
+          -5
+        ],
+        [
+          4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m12-s2",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -3,
+          -4,
+          6
+        ],
+        [
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          -4
+        ],
+        [
+          -2,
+          5,
+          6
+        ],
+        [
+          3,
+          -4,
+          5
+        ],
+        [
+          2,
+          -4,
+          5
+        ],
+        [
+          -2,
+          -3,
+          6
+        ],
+        [
+          2,
+          -4,
+          5
+        ],
+        [
+          1,
+          2,
+          -5
+        ],
+        [
+          1,
+          -3,
+          -4
+        ],
+        [
+          -1,
+          -5,
+          -6
+        ],
+        [
+          -2,
+          3,
+          -6
+        ]
+      ]
+    },
+    {
+      "id": "authored-n6-m12-s3",
+      "kind": "authored_scale_check",
+      "n": 6,
+      "clauses": [
+        [
+          -1,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -4,
+          5,
+          -6
+        ],
+        [
+          -3,
+          4,
+          -6
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -2,
+          -6
+        ],
+        [
+          1,
+          3,
+          -4
+        ],
+        [
+          1,
+          -3,
+          4
+        ],
+        [
+          -3,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          -6
+        ],
+        [
+          -1,
+          -4,
+          5
+        ],
+        [
+          2,
+          -3,
+          -4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m4-s0",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          1,
+          -4,
+          -5
+        ],
+        [
+          -1,
+          6,
+          -7
+        ],
+        [
+          -1,
+          2,
+          5
+        ],
+        [
+          1,
+          -4,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m4-s1",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          5,
+          -6,
+          -7
+        ],
+        [
+          -3,
+          -4,
+          6
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          2,
+          -3,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m4-s2",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          1,
+          3,
+          -6
+        ],
+        [
+          2,
+          3,
+          -7
+        ],
+        [
+          -3,
+          4,
+          7
+        ],
+        [
+          -2,
+          -5,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m4-s3",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          2,
+          6,
+          -8
+        ],
+        [
+          1,
+          2,
+          -8
+        ],
+        [
+          -2,
+          -4,
+          8
+        ],
+        [
+          -2,
+          -6,
+          -8
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m8-s0",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          -2,
+          3,
+          6
+        ],
+        [
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          5
+        ],
+        [
+          -2,
+          5,
+          7
+        ],
+        [
+          -3,
+          -5,
+          8
+        ],
+        [
+          4,
+          5,
+          -7
+        ],
+        [
+          2,
+          -3,
+          -8
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m8-s1",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          -3,
+          5,
+          -6
+        ],
+        [
+          -4,
+          6,
+          -7
+        ],
+        [
+          -1,
+          -5,
+          -8
+        ],
+        [
+          -1,
+          -3,
+          8
+        ],
+        [
+          -2,
+          -3,
+          -7
+        ],
+        [
+          4,
+          -7,
+          -8
+        ],
+        [
+          4,
+          6,
+          -7
+        ],
+        [
+          -4,
+          -7,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m8-s2",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          -1,
+          -3,
+          -8
+        ],
+        [
+          1,
+          -2,
+          7
+        ],
+        [
+          -2,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          3,
+          6,
+          -8
+        ],
+        [
+          -2,
+          -4,
+          -8
+        ],
+        [
+          3,
+          6,
+          -7
+        ],
+        [
+          -2,
+          3,
+          -7
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m8-s3",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          -1,
+          -2,
+          -3
+        ],
+        [
+          3,
+          -6,
+          8
+        ],
+        [
+          1,
+          -2,
+          6
+        ],
+        [
+          1,
+          5,
+          -7
+        ],
+        [
+          1,
+          -2,
+          -7
+        ],
+        [
+          2,
+          -3,
+          8
+        ],
+        [
+          1,
+          -4,
+          7
+        ],
+        [
+          2,
+          -5,
+          -6
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m12-s0",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          -6,
+          -7,
+          8
+        ],
+        [
+          1,
+          3,
+          -4
+        ],
+        [
+          2,
+          3,
+          -5
+        ],
+        [
+          4,
+          -5,
+          7
+        ],
+        [
+          3,
+          5,
+          -8
+        ],
+        [
+          3,
+          -6,
+          -8
+        ],
+        [
+          -2,
+          -6,
+          7
+        ],
+        [
+          1,
+          -6,
+          7
+        ],
+        [
+          -2,
+          -4,
+          6
+        ],
+        [
+          -4,
+          -6,
+          -7
+        ],
+        [
+          -3,
+          -6,
+          -8
+        ],
+        [
+          2,
+          -5,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m12-s1",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          -3,
+          -4,
+          7
+        ],
+        [
+          -1,
+          -2,
+          6
+        ],
+        [
+          -1,
+          3,
+          7
+        ],
+        [
+          5,
+          -6,
+          -8
+        ],
+        [
+          1,
+          2,
+          -8
+        ],
+        [
+          -2,
+          3,
+          8
+        ],
+        [
+          -1,
+          2,
+          7
+        ],
+        [
+          4,
+          7,
+          -8
+        ],
+        [
+          -1,
+          4,
+          -6
+        ],
+        [
+          4,
+          -5,
+          8
+        ],
+        [
+          -4,
+          5,
+          6
+        ],
+        [
+          -1,
+          -3,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m12-s2",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          4,
+          -5,
+          -7
+        ],
+        [
+          -1,
+          -6,
+          7
+        ],
+        [
+          1,
+          -5,
+          6
+        ],
+        [
+          -2,
+          -3,
+          8
+        ],
+        [
+          3,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          -4,
+          5,
+          -8
+        ],
+        [
+          3,
+          -7,
+          -8
+        ],
+        [
+          -4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          -8
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "authored-n8-m12-s3",
+      "kind": "authored_scale_check",
+      "n": 8,
+      "clauses": [
+        [
+          2,
+          4,
+          -5
+        ],
+        [
+          2,
+          -4,
+          5
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          -2,
+          3,
+          -8
+        ],
+        [
+          -1,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          -1,
+          -3,
+          6
+        ],
+        [
+          3,
+          4,
+          -6
+        ],
+        [
+          -2,
+          -5,
+          7
+        ],
+        [
+          1,
+          -2,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          -8
+        ]
+      ]
+    }
+  ]
+}
