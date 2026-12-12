@@ -1,0 +1,19 @@
+{
+  "runtime_files": {
+    "algebra.mjs": "654a42c4bea8229aba2cfed10a1dfb004ffe83786993f69ddd8b57033a5cd929",
+    "app.mjs": "243e37fc594f9d38e9a22975b3578ed4700a81de4cf3a3239523de3f78d4304a",
+    "fonts/big-shoulders/OFL.txt": "fbc746aabf0eb1847dfd92e2efc4596d79fa897d60b8e64062a22f585508fb3f",
+    "fonts/big-shoulders/SOURCE.txt": "bdb1ded9454352cb2f533d619731e1b0767dd82cfb5a05ed897a4119cec10e59",
+    "fonts/big-shoulders/big-shoulders-normal-100-900-latin.woff2": "f6bc5bafdcae342b2551cc1068a0ad889621c1a8f6f36254b6224933d266f473",
+    "fonts/big-shoulders/font-face.css": "c4dacba1a83b4f981ddf6e1f0e020db04f9b153a5fff9a154f10b646d9320804",
+    "fonts/public-sans/OFL.txt": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac",
+    "fonts/public-sans/SOURCE.txt": "6b3738b104be39f6631b3fb9b72f6662166e8d56ecf916f46f7943f1bfc3f2f6",
+    "fonts/public-sans/font-face.css": "faaea853146ce76d40c8c42b6cf30ab31c5530ee488890ac1f940cf602cc2a26",
+    "fonts/public-sans/public-sans-italic-100-900-latin.woff2": "03c56a19a5ee626ef9007edcfca457e57eda0f5d4c8df0f713fbeb6e155b1b00",
+    "fonts/public-sans/public-sans-normal-100-900-latin.woff2": "c1b6da516e0062e9c2f341b3a51dd2d621d946da72f06c6cfe05fd9d2dd8622d",
+    "index.html": "4966a92a08a8e96aaed84b05f0744fc90d8664ed75f10959334bb63a032cf700",
+    "index.json": "4c3b746d5fc42a7e14374cf96151c3ca4d38c8f11751d3fed556ff10da1b3014",
+    "study.json.gz": "4068d5a659a8371ef46a9608e09ea742389386b2fa6c085547d314189e1278e4",
+    "style.css": "2f308d487272d3782201047ad647a0c4e7390072590c98bb84168b10aad6fc8e"
+  }
+}

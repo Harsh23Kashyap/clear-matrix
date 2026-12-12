@@ -1,0 +1,8 @@
+# Sources and notices
+
+- Qi Duan and Ehab Al-Shaer, *Outsourcing SAT-based Verification Computations in Network Security*, arXiv:2505.16137v1, 22 May 2025. [Paper](https://arxiv.org/abs/2505.16137v1). The full nine-page text was read and mathematical pages 4–5 inspected visually. The implemented scope is Section III-B. The PDF remains private and is linked rather than redistributed. The worked formula is a factual mathematical example reconstructed for this study, not an original released experimental corpus.
+- Qi Duan and Ehab Al-Shaer, *Firewall Regulatory Networks for Autonomous Cyber Defense*, [arXiv:2505.01436v1](https://arxiv.org/abs/2505.01436v1). Full extracted text read as context, not implemented. The PDF includes 2019 template venue metadata and placeholder identifiers; this is not a verified conference citation. The PDF remains private.
+- The matrix routines use standard exact elimination and elementary basis-column identities. No theoretical novelty or superiority over the conventional exact reference is claimed. No original source implementation was located during the source review.
+- Big Shoulders and Public Sans, SIL Open Font License 1.1. Complete license notices and download provenance accompany the self-hosted fonts under `website/fonts/`. Preserve those notices in redistribution. The font licenses retain original bytes through `.gitattributes`.
+
+Authored code and fixtures by Harsh Kashyap, under the MIT License in LICENSE. The original papers, author pages and other third-party assets retain their own terms. No institutional affiliation or endorsement is implied.

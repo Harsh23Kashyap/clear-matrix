@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "cases": 1168,
+  "mutations": 148,
+  "export_records": 1168,
+  "gzip_projection": "exact",
+  "nonbinary_mask": "explicitly labelled outside source choice"
+}
